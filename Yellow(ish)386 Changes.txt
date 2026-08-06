@@ -1,0 +1,323 @@
+Fire Red Changes:
+
+- National Dex evolution requirement removed
+
+- All Evolution Items / Stones available at Celadon Department Store
+- All Evolution Stones available at Viridian City Mart (Early access to Eevee Evolutions)
+- All Prizes set to 0 coins
+
+- Gym Leaders, Rival, Giovanni & Elite 4 have Pokémon Yellow teams & levels
+- Elite 4 Round 2 have more Generation 3 Pokémon
+- Improved Movesets for Stone Evolution Pokemon
+
+- Starters changed to Chikorita, Squirtle & Torchic
+- Safari Flee Rate Reduced
+
+- All Legendary Pokémon can be obtained in Cerulean Cave and have a catch rate of 50
+- All Fossil Pokémon obtainable in Pokémon Mansion
+- All unobtainable and version exclusive Pokémon available
+
+Evolution Changes:
+
+Poliwhirl LV.42 --> Politoed
+Kadabra LV.42 --> Alakazam
+Machoke LV.42 --> Machamp
+Graveler LV.42 --> Golem
+Slowpoke (Use Water Stone) --> Slowking
+Haunter LV.42 --> Gengar
+Onix LV.42 --> Steelix
+Seadra (Use Water Stone) --> Kingdra
+Scyther LV.42 --> Scizor
+Eevee (Use Sun Stone) --> Espeon
+Eevee (Use Moon Stone) --> Umbreon
+Porygon LV.42 --> Porygon2
+Feebas LV.20 --> Milotic
+Clamperl LV.42 --> Huntail
+Clamperl (Use Water Stone) --> Gorebyss
+
+Happiness level required to evolve reduced.  Pokémon should evolve through happiness immediately after levelling up
+
+Wild Pokémon Changes:
+
+- Route 1: All Starters & Eevee
+- Route 2: Zigzagoon, Poochyena, Lotad, Seedot, Bellsprout, Whismur
+- Route 3: Hoothoot, Skitty, Sandshrew
+- Route 4: Taillow, Zigzagoon, Poochyena, Sentret, Swablu
+ = Surf: Marill, Azumarill
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Seaking (Super Rod)
+- Route 5: Pichu, Igglybuff, Cleffa, Togepi, Magby, Elekid, Azurill, Smoochum, Tyrogue, Wynaut
+- Route 6: Bellsprout, Surskit, Ralts, Skitty, Spinda, Seedot, Lotad
+ = Surf: Slowpoke, Slowbro, Golduck
+ = Fish: Feebas (Old Rod), Remoraid (Good Rod), 
+- Route 7: Bellsprout, Taillow, Swablu, Vulpix, Houndour, Murkrow, Volbeat, Illumise
+- Route 8: Abra, Kadabra, Vulpix, Zangoose, Seviper
+- Route 9: Taillow, Sentret, Spinarak, Ledyba, Hoothoot, Zigzagoon, Sandshrew, Mankey
+- Route 10: Mareep, Marill, Sunkern, Taillow, Wingull, Electrike, Gulpin
+ = Surf: Chinchou, Lanturn
+ = Fish: Feebas (Old Rod), Chinchou (Good Rod), Lanturn (Super Rod)
+- Route 11: Sandshrew, Abra, Ralts, Natu, Wingull
+ = Surf: Slowpoke, Slowbro
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Seaking (Super Rod)
+- Route 12: Bellsprout, Tropius, Flaaffy, Noctowl, Linoone, Absol, Weepinbell, Pelipper, Farfetchd
+ = Surf: Wingull, Pelipper
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Seadra (Super Rod)
+- Route 13: Farfetchd, Swellow, Wingull, Pelipper, Bellsprout
+ = Surf: Wingull, Pelipper
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Corsola (Super Rod)
+- Route 14: Venomoth, Marill, Miltank, Lombre, Nuzleaf
+- Route 15: Linoone, Mightyena, Venomoth, Taillow, Swellow
+- Route 16: Sentret, Furret, Swablu, Farfetch'd, Wingull, Roselia, 
+- Route 17: Roselia, Tropius, Ponyta, Taillow, Swellow, Noctowl, Lickitung
+- Route 18: Lickitung, Roselia, Taillow, Noctowl, Swablu
+- Route 19 Surf: Wingull, Mantine, Wailmer, Staryu
+- Route 19 Fish: Feebas (Old Rod), Clamperl (Good Rod), Carvanha (Super Rod), Slowpoke (Super Rod), Corsola (Super Rod)
+- Route 20 Surf: Wingull, Wailmer, Mantine, Staryu
+- Route 20 Fish: Feebas (Old Rod), Corphish (Good Rod), Carvanha (Super Rod) Remoraid (Super Rod), Corsola (Super Rod)
+- Route 21 North: Mareep, Houndour, Marill, Mr. Mime, Vigoroth, Smeargle, Girafarig, Absol
+ = Surf: Wingull, Pelipper, Slowpoke, Tentacruel
+ = Fishing: Feebas (Old Rod), Slowpoke (Good Rod), Shellder (Super Rod), Huntail (Super Rod)
+- Route 21 South: Mareep, Houndour, Marill, Mr. Mime, Vigoroth, Smeargle, Girafarig, Absol
+ = Surf: Wingull, Pelipper, Slowpoke, Tentacruel
+ = Fish: Feebas (Old Rod), Slowpoke (Good Rod), Shellder (Super Rod), Gorebyss (Super Rod)
+- Route 22: Sentret, Zigzagoon, Poochyena, Seedot, Lotad, Ledyba, Spinarak, Nidoran Male, Nidoran Female
+ = Surf: Wingull, Corphish, Slowpoke
+ = Fish: Feebas (Old Rod), Slowpoke (Good Rod), Seaking (Super Rod)
+- Route 23: Sandshrew, Sandslash, Dodrio, Loudred, Tropius
+ = Surf: Corphish, Slowpoke, Golduck
+ = Fish: Feebas (Old Rod), Krabby (Good Rod), Barboach (Super Rod)
+- Route 24: Bellsprout, Ralts, Wooper
+ = Surf: Wooper, Quagsire, Tentacruel
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Goldeen (Super Rod), Qwilfish (Super Rod)
+- Route 25: Bellsprout, Ralts, Wooper
+ = Surf: Wooper, Quagsire
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Slowpoke (Super Rod)
+
+Pallet Town:
+ = Surf: Wingull, Slowpoke, Tentacruel
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Chinchou (Super Rod)
+
+Viridian City:
+ = Surf: Slowpoke, Wingull, Golduck
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Whiscash (Super Rod)
+
+Cerulean City:
+ = Surf: Slowpoke, Pelipper, Staryu, Tentacruel
+ = Fish: Feebas (Old Rod), Luvdisc (Good Rod), Shellder (Super Rod), Seaking (Super Rod)
+
+Vermillion City:
+ = Surf: Wingull, Pelipper, Goldeen, Tentacruel
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Barboach (Super Rod)
+
+Celadon City:
+ = Surf: Grimer, Gulpin, Wingull
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Goldeen (Good Rod), Shellder (Good Rod), Luvdisc (Good Rod), Gulpin (Super Rod), Gyarados (Super Rod)
+
+Fuschia City:
+ = Surf: Wingull, Pelipper
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Luvdisc (Super Rod)
+
+Cinnabar Island:
+ = Surf: Wingull, Pelipper, Tentacruel
+ = Fish: Feebas (Old Rod), Corsola (Good Rod), Remoraid (Super Rod), Relicanth (Super Rod)
+
+One Island:
+ = Surf: Wingull, Pelipper, Gyarados
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Remoraid (Super Rod)
+
+- Kindle Road: Taillow, Swellow, Skarmory
+ = Surf: Luvdisc, Staryu, Starmie
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Carvanha (Super Rod)
+
+- Treasure Beach: Wingull, Pelipper, Krabby, Kingler
+ = Surf: Luvdisc, Mantine, Whiscash
+ = Fish: Feebas (Old Rod), Shellder (Good Rod), Kingdra (Super Rod)
+
+Two Island:
+
+- Cape Brink: Bellsprout, Breloom
+ = Surf: Staryu, Starmie
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Crawdaunt (Super Rod)
+
+
+Three Island Forest: Swellow, Furret, Slakoth, Vigoroth, Weepinbell
+ = Surf: Golduck, Pelipper, Slowpoke, Slowbro
+ = Fish: Feebas (Old Rod), Horsea (Good Rod), Barboach (Super Rod), Seadra (Super Rod)
+
+- Bond Bridge: Bellsprout, Lombre, Nuzleaf, Breloom
+ = Surf: Slowpoke, Slowbro, Slowking
+ = Fish: Feebas (Old Rod), Remoraid (Good Rod), Barboach (Super Rod), Corphish (Super Rod)
+
+- Port: Zigzagoon, Poochyena, Lotad, Seedot, Shroomish, Slakoth, Vigoroth, Miltank
+
+Four Island:
+ = Surf: Barboach, Whiscash, Quagsire
+ = Fish: Feebas (Old Rod), Shellder (Good Rod), Politoed (Super Rod)
+
+Iceland Cave Entrance: Spheal, Snorunt, Jynx, Sealeo, Glalie, Crobat
+ = Surf: Quagsire
+ = Fish: Feebas (Old Rod), Horsea (Good Rod), Seadra (Super Rod), Kingdra (Super Rod)
+
+Iceland Cave 1F: Snorunt, Spheal, Piloswine, Sneasel, Jynx, 
+Iceland Cave B1F: Sneasel, Sealeo, Piloswine, Glalie, Crobat, 
+
+Iceland Cave Back: Spheal, Krabby, Jynx, Kingler
+ = Surf: Mantine, Seadra
+ = Fish: Feebas (Old Rod), Remoraid (Good Rod), Clamper (Super Rod), Octillery (Super Rod)
+
+Five Island:
+ = Surf: Wingull, Pelipper, Wailmer
+ = Fish: Feebas (Old Rod), Wailmer (Good Rod), Wailord (Super Rod)
+
+- Resort Gorgeous:
+ = Surf: Skiploom
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Qwilfish (Super Rod)
+
+- Water Labyrinth:
+ = Surf: Skiploom
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Carvanha (Super Rod)
+
+- Meadow: Swablu, Zangoose, Seviper, Miltank, Spoink, Grumpig, Togetic
+ = Surf: Skiploom
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Sharpedo (Super Rod)
+
+- Memorial Pillar: Oddish, Bellsprout, Paras, Nincada, Slakoth, Silcoon, Cascoon, Sunkern
+ = Surf: Slowpoke, Skiploom
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Staryu (Super Rod)
+
+Six Island:
+ - Cave 1: Geodude, Nosepass, Sudowoodo, Onix, Wooper, Mawile, Makuhita, Meditite, Aron, Sandshrew
+ - Cave 2: Electrike, Pikachu, Magnemite, Voltorb, Plusle, Minun, Electabuzz
+ - Cave 3: Ledyba, Spinarak, Yanma, Shuckle, Heracross, Silcoon, Cascoon, Illumise, Volbeat, Venonat, Surskit
+ - Cave 4: Murkrow, Sableye, Absol, Poochyena, Cacnea, Vulpix, Growlithe, Slugma, Numel, Ponyta
+ - Cave 5: Lickitung, Jigglypuff, Eevee, Sentret, Stantler, Whismur, Snubbull, Zigzagoon, Slakoth, Skitty, Kecleon, 
+ - Cave 6: Zigzagoon, Slakoth, Stantler, Castform, Zangoose, Jigglypuff, Meowth, Lickiung, Skitty, Kecleon, Spinda
+ - Cave 7: Geodude, Rhyhorn, Nosepass, Sudowoodo, Aron, Larvitar, Solrock, Lunatone, Onix
+ - Cave 8: Raticate, Linoone, Zangoose, Loudred, Meowth, Jigglypuff, Swablu, Kecleon, Lickitung, Aipom
+ - Cave 9: Whismur, Lickitung, Porygon, Kecleon, Slakoth, Jigglypuff, Loudred, Meowth
+
+- Pattern Bush: Sentret, Scyther, Pinsir, Slakoth, Shroomish
+
+- Lost Cave Room 1: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 2: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 3: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 4: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 5: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 6: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 7: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 8: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 9: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 10: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 11: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 12: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 13: Houndour, Misdreaus, Sableye, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+- Lost Cave Room 14: Houndoom, Misdreaus, Sableye, Crobat, Murkrow, Sneasel, Absol, Banette, Shedinja, Dusclops
+
+- Outcast Island: 
+ = Surf: Barboach, Clamperl, Huntail, Gorebyss
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Barboach (Super Rod)
+
+- Green Path
+ = Surf: Slowpoke, Staryu
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Seaking (Super Rod)
+
+- Water Path: Girafarig, Pineco, Forretress
+ = Surf: Carvanha, Sharpedo
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Corsola (Super Rod)
+
+- Ruin Valley: Xatu, Ralts, Kirlia, Spoink, Grumpig, Chimecho
+ = Surf: Quagsire, Barboach, Whiscash
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Remoraid (Super Rod)
+
+
+Seven Island: Unown
+
+- Trainer Tower
+ = Surf: Staryu, Starmie
+ = Fish: Feebas (Old Rod), Shellder (Good Rod), Remoraid (Super Rod)
+
+- Seavault Canyon Entrance: Donphan, Sandshrew, Sandslash, Zangoose, Seviper
+- Seavault Canyon: Donphan, Pupitar
+
+- Tanoby Ruins
+ = Surf: Clamperl, Gorebyss, Huntail
+ = Fish: Feebas (Old Rod), Goldeen (Good Rod), Kingdra (Super Rod)
+
+Viridian Forest: Ledyba, Shroomish, Spinarak, Nincada, Taillow, Hoppip, Wurmple, Slakoth
+
+Mt. Moon 1F: Aron, Makuhita, Dunsparce
+Mt. Moon B1F: Whismur, Mawile, Skitty, 
+Mt. Moon B2F: Aron, Mawile, Whismur, Dunsparce, Makuhita
+
+SS Anne Exterior:
+ = Surf: Wingull, Pelipper, Remoraid
+ = Fish: Feebas (Old Rod), Remoraid (Good Rod), Octillery (Super Rod), Qwilfish (Super Rod)
+
+Victory Road 1F: Meditite, Medicham, Makuhita, Hariyama, Claydol
+Victory Road 2F: Lairon, Houndoom, Miltank, Donphan, Trapinch, Vibrava, Claydol
+Victory Road 3F: Sandslash, Granbull, Ursaring, Steelix, Porygon 2, Mawile, Altaria
+
+Pokémon Mansion 1F: Slugma, Gulpin, Vulpix, Magmar, Houndour, Torkoal
+Pokémon Mansion 2F: Numel, Spoink, Gulpin, Chimecho, Baltoy, Vulpix, Magmar
+Pokémon Mansion 3F: Torkoal, Magmar, Numel, Houndour, Houndoom, Ponyta
+Pokémon Mansion B1F: Kabuto, Omanyte, Lileep, Anorith, Aerodactyl, Beldum, Solrock, Lunatone, Porygon, Castform, Kecleon, Spinda
+
+Safari Zone Center: Sunkern, Pinsir, Heracross, Stantler
+ = Surf: Barboach, Marill, Wooper, 
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Remoraid (Super Rod)
+
+Safari Zone East: Girafarig, Surskit, Zangoose, Snubbull, Seviper, Tropius
+ = Surf: Luvdisc, Carvanha, Slowpoke, Slowbro
+ = Fish: Feebas (Old Rod), Remoraid (Good Rod), Octillery (Super Rod), Seadra (Super Rod)
+
+Safari Zone North: Forretress, Volbeat, Illumise, Lombre, Nuzleaf, Swablu, 
+ = Surf: Horsea, Poliwag, Pelipper, Golduck
+ = Fish: Feebas (Old Rod), Corphish (Good Rod), Seadra (Super Rod)
+
+Safari Zone West: Snubbull, Teddiursa, Absol, Skarmory, Miltank
+ = Surf: Wooper, Azumarill, Quagsire, Corphish
+ = Fish: Feebas (Old Rod), Luvdisc (Good Rod), Seadra, Super Rod)
+
+- Cerulean Cave 1F: Sandslash, Rhydon, Electrode, Articuno, Zapdos, Moltres, Mew, Scyther, Pinsir, Tauros, Kangaskhan, Chansey
+ = Surf: Chinchou, Lanturn, Corsola
+ = Fish: Feebas (Old Rod) Barboach, Corphish, Wailmer (Good Rod), Carvanha, Sharpedo, Relicanth (Super Rod)
+
+- Cerulean Cave 2F: Crobat, Miltank, Raikou, Suicune, Entei, Lugia, Ho-oh, Gligar, Espeon, Umbreon, Celebi, Wobbuffet
+
+- Cerulean Cave B1F: Bagon, Groudon, Regice, Regirock, Registeel, Latias, Latios, Jirachi, Rayquaza, Deoxys, Aggron, Claydol
+ = Surf: Huntail, Gorebyss, Sharpedo, Kyogre, Milotic
+ = Fish: Feebas (Old Rod), Clamperl, Carvanha, Wailmer (Good Rod), Sharpedo, Whiscash, Octillery, Relicanth (Super Rod)
+
+Rock Tunnel 1F: Aron, Sudowoodo, Makuhita, Nosepass, Meditite, Sandshrew, Larvitar
+Rock Tunnel B1F: Mawile, Whismur, Gligar, Sudowoodo, Dunsparce, Trapinch, Cacnea, Solrock, Lunatone
+
+Seafoam Islands 1F: Snorunt, Spheal, Slowpoke, Seel, Sneasel, Delibird, Corphish, Crobat, Staryu
+Seafoam Islands B1F: Spheal, Snorunt, Slowpoke, Corphish, Staryu, Delibird, Jynx, Sneasel
+Seafoam Islands B2F: Staryu, Slowbro, Crobat, Jynx, Sneasel, Swinub
+Seafoam Islands B3F: Crobat, Sealeo. Glalie, Krabby
+ = Surf:
+ = Fish: Feebas (Old Rod), Poliwag (Good Rod), Corsola (Super Rod)
+Seafoam Islands B4F: Corphish, Crobat, Jynx, Spheal, Snorunt, Sealeo, Glalie, 
+ = Surf:
+ = Fish: Feebas (Old Rod), Barboach (Good Rod), Seadra, Kingdra (Super Rod)
+
+Pokémon Tower 3F: Shuppet. Duskull, Misdreavus, Sableye
+Pokémon Tower 4F: Shuppet. Duskull, Misdreavus, Sableye
+Pokémon Tower 5F: Shuppet. Duskull, Misdreavus, Sableye
+Pokémon Tower 6F: Shuppet. Duskull, Misdreavus, Sableye
+Pokémon Tower 7F: Shuppet. Duskull, Misdreavus, Sableye, Shedinja
+
+Power Plant: Mareep, Electrike, Plusle, Minun
+
+Mt. Ember Exterior: Swablu, Vulpix, Linoone, Mightyena
+
+Mt. Ember Summit Path 1F: Nosepass, Makuhita, Meditite, Baltoy, Vibrava, Torkoal, 
+Mt. Ember Summit Path 2F: Sandshrew, Sandslash, Magcargo, Medicham, Hariyama, Meditite, Makuhita, Whismur, Loudred
+Mt. Ember Summit Path 3F: Slugma, Vulpix, Ninetales, Growlithe, Arcanine, Magmar, Torkoal
+
+Mt. Ember Ruby Path 1F: Whismur, Larvitar, Trapinch, Vibrava, Graveler, Loudred, Aron, Lairon
+Mt. Ember Ruby Path B1F: Aron, Bagon, Torkoal, Magmar, Solrock, Graveler, Baltoy, Claydol
+Mt. Ember Ruby Path B2F: Whismur, Aron, Lairon, Loudred, Solrock, 
+Mt. Ember Ruby Path B3F: Numel, Camerupt, Mawile, Lunatone, Magmar, Vulpix, Chimecho
+Mt. Ember Ruby Path B4F: Lairon, Loudred, Solrock, Camerupt, Vibrava, Shelgon, Torkoal, Claydol
+Mt. Ember Ruby Path B5F: Graveler, Mawile, Magcargo, Vibrava, Shelgon, Claydol, Magmar, Lunatone
+
