@@ -1,2 +1,3 @@
-# Pokemon-Yellow-ish-386
-Romhack of Pokemon Fire Red to include all 386 Pokemon and bring Gym Leaders, Rival &amp; Elite 4 Closer to Pokemon Yellow
+Please see the Yellow(ish)386 Changes.txt for a guide on what the ROM modifies
+
+Apply the xdelta patch to a legitimate Pokemon Fire Red Rom either via an internet based resource or download patching software
